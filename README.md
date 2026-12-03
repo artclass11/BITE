@@ -1,3 +1,24 @@
+# BITE — Bitcoin P2P Exchange
+
+A Bitcoin-only, peer-to-peer exchange research project focused on user-controlled signing and decentralized order discovery.
+
+<p align="center">
+<a href="https://github.com/artclass11/BITE/archive/refs/heads/main.zip"><img alt="Download Source ZIP" src="https://img.shields.io/badge/Download-Source%20ZIP-1F6FEB?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/BITE/tree/main/docs"><img alt="Open Design & Security" src="https://img.shields.io/badge/Open-Design%20%26%20Security-4B5563?style=for-the-badge"></a>
+<a href="https://www.instagram.com/amormagics/"><img alt="Contact Instagram" src="https://img.shields.io/badge/Contact-Instagram-C13584?style=for-the-badge"></a>
+</p>
+
+**Status:** Research / prototype foundation. No live exchange, custody, deposits, withdrawals, escrow, USD payment processing or real-money trading is implemented.
+
+The source ZIP contains project files, not a prebuilt installer. A platform-specific download is shown only when a release asset is available.
+
+**Interested in acquiring, licensing or partnering on this project?** [Contact @amormagics on Instagram](https://www.instagram.com/amormagics/).
+
+## Project documentation
+
+<details>
+<summary>Open full setup instructions, technical documentation and project details</summary>
+
 # BITE
 
 **BITE is a Bitcoin-only, peer-to-peer exchange project.**
@@ -85,3 +106,5 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). Security-sensitive changes must include
 ---
 
 BITE is an engineering project, not investment advice, a bank, a broker, or a promise of returns.
+
+</details>
